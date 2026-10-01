@@ -1,0 +1,23 @@
+# Amazon ML Challenge 2026 — Baseline Track (TF-IDF + Fellegi-Sunter)
+# Python 3.11+
+# -------------------------------------------------------------------
+# Core data science
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+pyarrow>=14.0
+
+# String similarity
+python-Levenshtein>=0.21       # fast C-backed edit distance
+rapidfuzz>=3.0                 # Jaro-Winkler, partial ratio, etc.
+
+# Unicode normalization (stdlib unicodedata is enough, but unidecode
+# handles transliteration edge cases)
+Unidecode>=1.3
+
+# Sparse matrix serialization
+joblib>=1.3
+
+# Progress bars for long loops
+tqdm>=4.65

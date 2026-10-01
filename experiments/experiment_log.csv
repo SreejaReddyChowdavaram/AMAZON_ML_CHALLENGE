@@ -1,0 +1,6 @@
+experiment_id,owner,date,hypothesis,normalization_version,retrieval_version,features,model,threshold,candidate_recall,precision,recall,macro_f05,runtime,decision,artifact_path
+1,Claude Opus,2026-09-25,Original Baseline Fellegi-Sunter with exact retrieval,v1,v1,pair_features_v1,Fellegi-Sunter,0.70,0.6392,0.7943,0.5975,0.6915,378.5s,Baseline,artifacts/retrieval/baseline_before_upgrade.json
+2,Codex,2026-09-25,LightGBM GBDT on pair features with calibrated threshold,v1,v1,pair_features_v1,LightGBM,0.55,0.6392,0.9747,0.5913,0.7738,2.77s,Accepted,artifacts/evaluation/model_comparison.json
+3,Codex,2026-09-25,Multi-Channel Inverted Index Retrieval (K=100) + LightGBM (thresh=0.45),v1,v2_multichannel,pair_features_v1,LightGBM,0.45,0.7094,0.9694,0.5953,0.7740,2.51s,Accepted,artifacts/evaluation/model_comparison.json
+4,Claude Opus,2026-09-25,High-Recall 8-Channel Sparse Inverted Retrieval (Exact+Tokens+4Gram+Prefix+Address+Country) K=100,v1,v3_high_recall_multichannel,pair_features_v1,None,N/A,0.8756,0.0339,0.8756,N/A,1.68s,Accepted,artifacts/retrieval/retrieval_experiments.json
+5,Claude Opus,2026-09-25,High-Recall 8-Channel Sparse Inverted Retrieval (K=200),v1,v3_high_recall_multichannel_k200,pair_features_v1,None,N/A,0.9034,0.0194,0.9034,N/A,1.68s,Accepted,artifacts/retrieval/retrieval_experiments.json
