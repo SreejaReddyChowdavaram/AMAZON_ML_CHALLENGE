@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-09-25 20:57:00",
+  "total_true_matches": 8627,
+  "evaluated_k": 100,
+  "total_found": 7554,
+  "total_missed": 1073,
+  "candidate_recall": 0.8756,
+  "category_breakdown": {
+    "complex_variation_or_low_overlap": 1065,
+    "short_name_or_acronym": 8
+  },
+  "category_percentages": {
+    "complex_variation_or_low_overlap": 99.25,
+    "short_name_or_acronym": 0.75
+  }
+}

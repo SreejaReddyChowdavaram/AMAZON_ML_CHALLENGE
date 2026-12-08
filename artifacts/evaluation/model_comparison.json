@@ -1,0 +1,40 @@
+{
+  "Fellegi-Sunter": {
+    "macro_f05": 0.6893,
+    "micro_f05": 0.7501,
+    "micro_precision": 0.8005,
+    "micro_recall": 0.5991,
+    "total_tp": 5169,
+    "total_fp": 1288,
+    "total_fn": 3459,
+    "n_entities": 2500,
+    "singleton_total": 162,
+    "singleton_correct": 96,
+    "singleton_accuracy": 0.5926,
+    "false_merge_count": 66,
+    "false_merge_rate": 0.4074,
+    "mean_f05_per_entity": 0.6893,
+    "median_f05_per_entity": 0.7895,
+    "best_threshold": 0.7,
+    "runtime_seconds": 0.67
+  },
+  "LightGBM": {
+    "macro_f05": 0.774,
+    "micro_f05": 0.8612,
+    "micro_precision": 0.9694,
+    "micro_recall": 0.5953,
+    "total_tp": 5136,
+    "total_fp": 162,
+    "total_fn": 3492,
+    "n_entities": 2500,
+    "singleton_total": 162,
+    "singleton_correct": 151,
+    "singleton_accuracy": 0.9321,
+    "false_merge_count": 11,
+    "false_merge_rate": 0.0679,
+    "mean_f05_per_entity": 0.774,
+    "median_f05_per_entity": 0.8824,
+    "best_threshold": 0.45,
+    "runtime_seconds": 2.51
+  }
+}

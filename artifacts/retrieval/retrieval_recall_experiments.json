@@ -1,0 +1,50 @@
+{
+  "MultiChannel_K60": {
+    "candidate_recall": 0.6808,
+    "candidate_precision": 0.0559,
+    "total_true_matches": 8638,
+    "total_found": 5881,
+    "total_candidates": 105182,
+    "entities_with_matches": 2342,
+    "perfect_recall_entities": 862,
+    "perfect_recall_pct": 36.81,
+    "avg_candidates_per_entity": 44.9,
+    "runtime_seconds": 1.08
+  },
+  "MultiChannel_K80": {
+    "candidate_recall": 0.6947,
+    "candidate_precision": 0.0446,
+    "total_true_matches": 8638,
+    "total_found": 6001,
+    "total_candidates": 134444,
+    "entities_with_matches": 2342,
+    "perfect_recall_entities": 907,
+    "perfect_recall_pct": 38.73,
+    "avg_candidates_per_entity": 57.4,
+    "runtime_seconds": 0.86
+  },
+  "MultiChannel_K100": {
+    "candidate_recall": 0.7094,
+    "candidate_precision": 0.0377,
+    "total_true_matches": 8638,
+    "total_found": 6128,
+    "total_candidates": 162506,
+    "entities_with_matches": 2342,
+    "perfect_recall_entities": 967,
+    "perfect_recall_pct": 41.29,
+    "avg_candidates_per_entity": 69.4,
+    "runtime_seconds": 0.6
+  },
+  "MultiChannel_K120": {
+    "candidate_recall": 0.7183,
+    "candidate_precision": 0.0328,
+    "total_true_matches": 8638,
+    "total_found": 6205,
+    "total_candidates": 189098,
+    "entities_with_matches": 2342,
+    "perfect_recall_entities": 994,
+    "perfect_recall_pct": 42.44,
+    "avg_candidates_per_entity": 80.7,
+    "runtime_seconds": 0.81
+  }
+}

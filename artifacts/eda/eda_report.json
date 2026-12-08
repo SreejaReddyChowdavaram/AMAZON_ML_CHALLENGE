@@ -1,0 +1,449 @@
+{
+  "generated_at": "2026-09-25 11:47:59",
+  "train_source1": {
+    "file": "train_source1.tsv",
+    "rows": 2206821,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 2206821,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 1539229,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 0.0,
+        "unique": 2130606,
+        "empty_strings": 0
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 2,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 668017,
+    "name_length": {
+      "mean": 24.0,
+      "median": 24.0,
+      "min": 3,
+      "max": 105,
+      "p25": 18.0,
+      "p75": 30.0,
+      "p99": 42.0
+    },
+    "duplicate_business_addresses_ci": 76215,
+    "address_length": {
+      "mean": 52.1,
+      "median": 41.0,
+      "min": 11,
+      "max": 256,
+      "p25": 33.0,
+      "p75": 70.0,
+      "p99": 124.0
+    },
+    "country_frequency": {
+      "US": 1323633,
+      "India": 883188
+    },
+    "id_prefix_distribution": {
+      "S1-": 2206821
+    }
+  },
+  "train_source2": {
+    "file": "train_source2.tsv",
+    "rows": 5034616,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 5034616,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 4402009,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 3.36,
+        "unique": 4337262,
+        "empty_strings": 168967
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 2,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 747146,
+    "name_length": {
+      "mean": 25.1,
+      "median": 25.0,
+      "min": 2,
+      "max": 104,
+      "p25": 19.0,
+      "p75": 31.0,
+      "p99": 48.0
+    },
+    "duplicate_business_addresses_ci": 733873,
+    "address_length": {
+      "mean": 46.2,
+      "median": 37.0,
+      "min": 0,
+      "max": 249,
+      "p25": 30.0,
+      "p75": 61.0,
+      "p99": 118.0
+    },
+    "country_frequency": {
+      "US": 3016817,
+      "India": 2017799
+    },
+    "id_prefix_distribution": {
+      "S2-": 5034616
+    }
+  },
+  "train_source3": {
+    "file": "train_source3.tsv",
+    "rows": 5285603,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 5285603,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 4651609,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 3.33,
+        "unique": 4632765,
+        "empty_strings": 175916
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 2,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 706520,
+    "name_length": {
+      "mean": 25.2,
+      "median": 25.0,
+      "min": 2,
+      "max": 123,
+      "p25": 18.0,
+      "p75": 31.0,
+      "p99": 50.0
+    },
+    "duplicate_business_addresses_ci": 653418,
+    "address_length": {
+      "mean": 46.7,
+      "median": 42.0,
+      "min": 0,
+      "max": 240,
+      "p25": 35.0,
+      "p75": 54.0,
+      "p99": 115.0
+    },
+    "country_frequency": {
+      "US": 3170056,
+      "India": 2115547
+    },
+    "id_prefix_distribution": {
+      "S3-": 5285603
+    }
+  },
+  "train_ground_truth": {
+    "file": "train_ground_truth.tsv",
+    "rows": 2206821,
+    "columns": [
+      "source1_entity_id",
+      "matched_entity_ids"
+    ],
+    "match_count_distribution": {
+      "0": 123247,
+      "1": 119157,
+      "2": 375212,
+      "3": 530841,
+      "4": 484115,
+      "5": 321957,
+      "6": 164868,
+      "7": 63968,
+      "8": 18680,
+      "9": 4205,
+      "10": 534,
+      "11": 37
+    },
+    "singleton_count": 123247,
+    "singleton_pct": 5.58,
+    "mean_matches": 3.46,
+    "max_matches": 11,
+    "total_match_pairs": 7638365,
+    "match_source_distribution": {
+      "S2-": 3693619,
+      "S3-": 3944746
+    }
+  },
+  "test_source1": {
+    "file": "test_source1.tsv",
+    "rows": 1732544,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 1732544,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 1238867,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 0.0,
+        "unique": 1677483,
+        "empty_strings": 0
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 3,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 494300,
+    "name_length": {
+      "mean": 23.8,
+      "median": 24.0,
+      "min": 3,
+      "max": 92,
+      "p25": 18.0,
+      "p75": 29.0,
+      "p99": 42.0
+    },
+    "duplicate_business_addresses_ci": 57995,
+    "address_length": {
+      "mean": 57.2,
+      "median": 50.0,
+      "min": 11,
+      "max": 268,
+      "p25": 36.0,
+      "p75": 74.0,
+      "p99": 126.0
+    },
+    "country_frequency": {
+      "India": 809986,
+      "US": 663106,
+      "France": 259452
+    },
+    "id_prefix_distribution": {
+      "S1-": 1732544
+    }
+  },
+  "test_source2": {
+    "file": "test_source2.tsv",
+    "rows": 4887273,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 4887273,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 4311041,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 2.65,
+        "unique": 4224784,
+        "empty_strings": 129408
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 3,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 680196,
+    "name_length": {
+      "mean": 25.7,
+      "median": 25.0,
+      "min": 2,
+      "max": 102,
+      "p25": 19.0,
+      "p75": 32.0,
+      "p99": 49.0
+    },
+    "duplicate_business_addresses_ci": 704998,
+    "address_length": {
+      "mean": 50.4,
+      "median": 43.0,
+      "min": 0,
+      "max": 269,
+      "p25": 32.0,
+      "p75": 67.0,
+      "p99": 120.0
+    },
+    "country_frequency": {
+      "India": 2312565,
+      "US": 1871330,
+      "France": 703378
+    },
+    "id_prefix_distribution": {
+      "S2-": 4887273
+    }
+  },
+  "test_source3": {
+    "file": "test_source3.tsv",
+    "rows": 5082316,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "columns_detail": {
+      "entity_id": {
+        "missing_pct": 0.0,
+        "unique": 5082316,
+        "empty_strings": 0
+      },
+      "business_name": {
+        "missing_pct": 0.0,
+        "unique": 4521929,
+        "empty_strings": 0
+      },
+      "business_address": {
+        "missing_pct": 2.68,
+        "unique": 4456436,
+        "empty_strings": 136098
+      },
+      "country": {
+        "missing_pct": 0.0,
+        "unique": 3,
+        "empty_strings": 0
+      }
+    },
+    "duplicate_rows": 0,
+    "duplicate_entity_ids": 0,
+    "duplicate_business_names_ci": 636225,
+    "name_length": {
+      "mean": 25.7,
+      "median": 25.0,
+      "min": 2,
+      "max": 103,
+      "p25": 19.0,
+      "p75": 32.0,
+      "p99": 50.0
+    },
+    "duplicate_business_addresses_ci": 631459,
+    "address_length": {
+      "mean": 48.7,
+      "median": 43.0,
+      "min": 0,
+      "max": 267,
+      "p25": 35.0,
+      "p75": 59.0,
+      "p99": 117.0
+    },
+    "country_frequency": {
+      "India": 2405000,
+      "US": 1945701,
+      "France": 731615
+    },
+    "id_prefix_distribution": {
+      "S3-": 5082316
+    }
+  },
+  "train_overlaps": {
+    "name_s1_s2_overlap": 340036,
+    "name_s1_s3_overlap": 342735,
+    "name_s2_s3_overlap": 455485,
+    "addr_s1_s2_overlap": 294681,
+    "addr_s1_s3_overlap": 170896,
+    "addr_s2_s3_overlap": 44745,
+    "s1_unique_names": 1538804,
+    "s2_unique_names": 4287470,
+    "s3_unique_names": 4579083,
+    "s1_unique_addrs": 2130606,
+    "s2_unique_addrs": 4300743,
+    "s3_unique_addrs": 4632185
+  },
+  "test_overlaps": {
+    "name_s1_s2_overlap": 306288,
+    "name_s1_s3_overlap": 310463,
+    "name_s2_s3_overlap": 424887,
+    "addr_s1_s2_overlap": 218889,
+    "addr_s1_s3_overlap": 157324,
+    "addr_s2_s3_overlap": 63763,
+    "s1_unique_names": 1238244,
+    "s2_unique_names": 4207077,
+    "s3_unique_names": 4446091,
+    "s1_unique_addrs": 1674549,
+    "s2_unique_addrs": 4182275,
+    "s3_unique_addrs": 4450857
+  },
+  "train_vs_test": {
+    "train_s1_rows": 2206821,
+    "test_s1_rows": 1732544,
+    "train_s2_rows": 5034616,
+    "test_s2_rows": 4887273,
+    "train_s3_rows": 5285603,
+    "test_s3_rows": 5082316,
+    "train_countries": [
+      "US",
+      "India"
+    ],
+    "test_countries": [
+      "India",
+      "US",
+      "France"
+    ]
+  },
+  "total_eda_time_seconds": 331.6
+}

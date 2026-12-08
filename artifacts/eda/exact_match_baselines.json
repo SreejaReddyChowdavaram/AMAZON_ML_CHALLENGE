@@ -1,0 +1,83 @@
+{
+  "exact_name_norm": {
+    "candidate_recall": 0.3025,
+    "candidate_precision": 0.0635,
+    "total_true_matches": 7638365,
+    "total_found": 2310641,
+    "total_candidates": 36365101,
+    "entities_with_matches": 2083574,
+    "perfect_recall_entities": 109990,
+    "perfect_recall_pct": 5.28,
+    "avg_candidates_per_entity": 17.5,
+    "strategy": "exact_name_norm",
+    "keys": [
+      "name_norm"
+    ],
+    "time_seconds": 95.6
+  },
+  "exact_address_norm": {
+    "candidate_recall": 0.1157,
+    "candidate_precision": 0.8239,
+    "total_true_matches": 7638365,
+    "total_found": 883454,
+    "total_candidates": 1072270,
+    "entities_with_matches": 2083574,
+    "perfect_recall_entities": 22005,
+    "perfect_recall_pct": 1.06,
+    "avg_candidates_per_entity": 0.5,
+    "strategy": "exact_address_norm",
+    "keys": [
+      "address_norm"
+    ],
+    "time_seconds": 85.6
+  },
+  "exact_name_compact": {
+    "candidate_recall": 0.3291,
+    "candidate_precision": 0.0644,
+    "total_true_matches": 7638365,
+    "total_found": 2513887,
+    "total_candidates": 39029292,
+    "entities_with_matches": 2083574,
+    "perfect_recall_entities": 129033,
+    "perfect_recall_pct": 6.19,
+    "avg_candidates_per_entity": 18.7,
+    "strategy": "exact_name_compact",
+    "keys": [
+      "name_compact"
+    ],
+    "time_seconds": 101.7
+  },
+  "exact_address_compact": {
+    "candidate_recall": 0.1192,
+    "candidate_precision": 0.8225,
+    "total_true_matches": 7638365,
+    "total_found": 910685,
+    "total_candidates": 1107255,
+    "entities_with_matches": 2083574,
+    "perfect_recall_entities": 22844,
+    "perfect_recall_pct": 1.1,
+    "avg_candidates_per_entity": 0.5,
+    "strategy": "exact_address_compact",
+    "keys": [
+      "address_compact"
+    ],
+    "time_seconds": 79.3
+  },
+  "exact_name_norm+country": {
+    "candidate_recall": 0.3025,
+    "candidate_precision": 0.0638,
+    "total_true_matches": 7638365,
+    "total_found": 2310641,
+    "total_candidates": 36241222,
+    "entities_with_matches": 2083574,
+    "perfect_recall_entities": 109990,
+    "perfect_recall_pct": 5.28,
+    "avg_candidates_per_entity": 17.4,
+    "strategy": "exact_name_norm+country",
+    "keys": [
+      "name_norm",
+      "country_norm"
+    ],
+    "time_seconds": 74.8
+  }
+}

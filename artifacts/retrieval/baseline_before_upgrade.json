@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-09-25 17:17:28",
+  "validation_entities": 2500,
+  "candidate_retrieval": {
+    "candidate_recall": 0.6392,
+    "candidate_precision": 0.063,
+    "total_true_matches": 8630,
+    "total_found": 5516,
+    "total_candidates": 87574,
+    "entities_with_matches": 2367,
+    "perfect_recall_entities": 747,
+    "perfect_recall_pct": 31.56,
+    "avg_candidates_per_entity": 37.0
+  },
+  "downstream_fellegi_sunter": {
+    "macro_f05": 0.6864,
+    "micro_f05": 0.7323,
+    "micro_precision": 0.7751,
+    "micro_recall": 0.5998,
+    "total_tp": 5181,
+    "total_fp": 1503,
+    "total_fn": 3457,
+    "n_entities": 2500,
+    "singleton_total": 153,
+    "singleton_correct": 91,
+    "singleton_accuracy": 0.5948,
+    "false_merge_count": 62,
+    "false_merge_rate": 0.4052,
+    "mean_f05_per_entity": 0.6864,
+    "median_f05_per_entity": 0.7895,
+    "best_threshold": 0.7
+  }
+}

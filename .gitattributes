@@ -1,0 +1,6 @@
+student_resource/dataset/*.tsv filter=lfs diff=lfs merge=lfs -text
+student_resource/dataset/**/*.tsv filter=lfs diff=lfs merge=lfs -text
+artifacts/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+artifacts/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/**/*.tsv filter=lfs diff=lfs merge=lfs -text
+artifacts/**/*.joblib filter=lfs diff=lfs merge=lfs -text

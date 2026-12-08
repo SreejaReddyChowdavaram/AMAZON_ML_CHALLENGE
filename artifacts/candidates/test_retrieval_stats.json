@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "s1_entities": 1732544,
+  "pool_size": 9969589,
+  "mean_candidates": 70.8,
+  "median_candidates": 100.0,
+  "p90_candidates": 100.0,
+  "p99_candidates": 100.0,
+  "max_candidates": 100,
+  "zero_candidates": 10585,
+  "reduction_ratio": 0.999993,
+  "total_time_seconds": 2538.1
+}

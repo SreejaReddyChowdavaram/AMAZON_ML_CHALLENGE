@@ -1,0 +1,31 @@
+{
+  "best_threshold": 0.5,
+  "final_metrics": {
+    "macro_f05": 0.8542,
+    "micro_f05": 0.9025,
+    "micro_precision": 0.9572,
+    "micro_recall": 0.7344,
+    "total_tp": 31745,
+    "total_fp": 1419,
+    "total_fn": 11481,
+    "n_entities": 12500,
+    "singleton_total": 720,
+    "singleton_correct": 648,
+    "singleton_accuracy": 0.9,
+    "false_merge_count": 72,
+    "false_merge_rate": 0.1,
+    "mean_f05_per_entity": 0.8542,
+    "median_f05_per_entity": 0.9375
+  },
+  "margins": {
+    "mean_margin": 0.1522,
+    "median_margin": 0.0056,
+    "p10_margin": 0.0001,
+    "p90_margin": 0.7858,
+    "confident_decisions": 2117,
+    "ambiguous_decisions": 9141,
+    "no_candidate_decisions": 1150,
+    "total_s1_entities": 12408
+  },
+  "total_time_seconds": 895.9
+}

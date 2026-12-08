@@ -1,0 +1,13 @@
+{
+  "split": "train",
+  "s1_entities": 2206821,
+  "pool_size": 10320219,
+  "mean_candidates": 67.6,
+  "median_candidates": 100.0,
+  "p90_candidates": 100.0,
+  "p99_candidates": 100.0,
+  "max_candidates": 100,
+  "zero_candidates": 16959,
+  "reduction_ratio": 0.999993,
+  "total_time_seconds": 3286.8
+}
